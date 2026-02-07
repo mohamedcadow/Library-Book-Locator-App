@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact • Paradise Library</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #0f172a, #1e3a8a);
+      font-family: Arial, sans-serif;
+      color: white;
+    }
+    /* Header */
+header {
+  background-color: #1f2933;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+header p {
+  color: #cbd5e1;
+  margin-top: 5px;
+}
+
+    /* NAVBAR */
+    .navbar {
+      padding: 20px;
+      text-align: center;
+    }
+
+    .navbar a {
+      color: #bfdbfe;
+      margin: 0 16px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 15px;
+    }
+
+    .navbar a:hover {
+      color: #ffffff;
+    }
+
+    /* HERO */
+    .contact-hero {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: calc(100vh - 80px);
+      padding: 20px;
+    }
+
+    .contact-box {
+      max-width: 700px;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(15px);
+      border-radius: 24px;
+      padding: 50px;
+      box-shadow: 0 30px 80px rgba(0,0,0,0.5);
+    }
+
+    .contact-box h1 {
+      font-size: 40px;
+      margin-bottom: 10px;
+    }
+
+    .contact-box p.subtitle {
+      font-size: 18px;
+      color: #c7d2fe;
+      margin-bottom: 40px;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .info-card {
+      background: rgba(255,255,255,0.12);
+      padding: 25px;
+      border-radius: 18px;
+    }
+
+    .info-card h3 {
+      margin: 0 0 8px;
+      font-size: 14px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: #93c5fd;
+    }
+
+    .info-card p {
+      margin: 0;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .footer-note {
+      margin-top: 40px;
+      font-size: 14px;
+      color: #cbd5f5;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+    <header><h1>📚 Library Book Locator</h1>
+    <p>Find where any book is located inside the library</p>
+  </header>
+
+  <nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="sections.html">Library Sections</a>
+    <a href="help.html">How to Use</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <section class="contact-hero">
+    <div class="contact-box">
+      <h1>📬 Get in Touch</h1>
+      <p class="subtitle">
+        Have questions, feedback, or ideas?  
+        This project was built for learning and growth.
+      </p>
+
+      <div class="info-grid">
+        <div class="info-card">
+          <h3>Developer</h3>
+          <p>Mohamed Abdulkadir</p>
+        </div>
+
+        <div class="info-card">
+          <h3>Phone Number</h3>
+          <p>+252612886683</p>
+        </div>
+
+        <div class="info-card">
+          <h3>Email</h3>
+          <p>example@email.com</p>
+        </div>
+      </div>
+
+      <div class="footer-note">
+        © 2026 • Library Project
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

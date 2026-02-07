@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Library Sections</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #0f172a, #1e3a8a);
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+/* Header */
+header {
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(12px);
+  color: white;
+  text-align: center;
+  padding: 28px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+header p {
+  color: #cbd5f5;
+  margin-top: 6px;
+}
+
+/* Navbar */
+.navbar {
+  padding: 16px;
+  text-align: center;
+}
+
+.navbar a {
+  color: #c7d2fe;
+  margin: 0 14px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.navbar a:hover {
+  color: white;
+}
+
+/* Page container */
+.page-container {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+
+/* Info cards */
+.info-card {
+  background: rgba(255,255,255,0.10);
+  backdrop-filter: blur(14px);
+  padding: 25px;
+  margin: 25px 0;
+  border-left: 6px solid #60a5fa;
+  border-radius: 18px;
+  box-shadow: 0 20px 45px rgba(0,0,0,0.45);
+}
+
+.info-card h3 {
+  margin-top: 0;
+  color: #93c5fd;
+}
+
+.info-card p {
+  color: #e5e7eb;
+  line-height: 1.6;
+}
+
+  </style>
+</head>
+<body>
+    <header><h1>📚 Library Book Locator</h1>
+    <p>Find where any book is located inside the library</p>
+  </header>
+
+<nav class="navbar">
+  <a href="index.html">Home</a>
+  <a href="sections.html">Library Sections</a>
+  <a href="help.html">How to Use</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<div class="page-container">
+  <h1>📚 Library Sections</h1>
+
+  <div class="info-card">
+    <h3>Science</h3>
+    <p>Books related to physics, chemistry, biology, and technology.</p>
+  </div>
+
+  <div class="info-card">
+    <h3>History</h3>
+    <p>Historical events, civilizations, and world history books.</p>
+  </div>
+
+  <div class="info-card">
+    <h3>Literature</h3>
+    <p>Novels, poetry, drama, and literary works.</p>
+  </div>
+
+  <div class="info-card">
+    <h3>Religion</h3>
+    <p>Books related to religious studies and beliefs.</p>
+  </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About • Library Book Locator</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #0f172a, #1e3a8a);
+      font-family: "Segoe UI", sans-serif;
+      color: white;
+    }
+    /* Header */
+header {
+  background-color: #1f2933;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+header p {
+  color: #cbd5e1;
+  margin-top: 5px;
+}
+
+    /* NAVBAR */
+    .navbar {
+      padding: 18px;
+      text-align: center;
+    }
+
+    .navbar a {
+      color: #c7d2fe;
+      margin: 0 14px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .navbar a:hover {
+      color: white;
+    }
+
+    /* HERO SECTION */
+    .about-hero {
+      min-height: calc(100vh - 70px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 30px;
+    }
+
+    .about-box {
+      max-width: 900px;
+      width: 100%;
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(16px);
+      border-radius: 26px;
+      padding: 55px;
+      box-shadow: 0 35px 90px rgba(0,0,0,0.55);
+    }
+
+    .about-box h1 {
+      font-size: 42px;
+      margin-bottom: 14px;
+    }
+
+    .about-box .subtitle {
+      font-size: 18px;
+      color: #cbd5f5;
+      margin-bottom: 45px;
+      line-height: 1.6;
+    }
+
+    /* FEATURES */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 25px;
+    }
+
+    .feature-card {
+      background: rgba(255,255,255,0.12);
+      padding: 28px;
+      border-radius: 20px;
+    }
+
+    .feature-card h3 {
+      margin: 0 0 10px;
+      font-size: 16px;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: #93c5fd;
+    }
+
+    .feature-card p {
+      margin: 0;
+      font-size: 17px;
+      line-height: 1.7;
+    }
+
+    .footer-note {
+      margin-top: 45px;
+      text-align: center;
+      font-size: 14px;
+      color: #c7d2fe;
+    }
+  </style>
+</head>
+<body>
+    <header><h1>📚 Library Book Locator</h1>
+    <p>Find where any book is located inside the library</p>
+  </header>
+
+  <nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="sections.html">Library Sections</a>
+    <a href="help.html">How to Use</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <section class="about-hero">
+    <div class="about-box">
+      <h1>📚 About the Library Book Locator</h1>
+
+      <p class="subtitle">
+        The Library Book Locator is a web-based application designed to help users
+        quickly and accurately locate physical books inside a library environment.
+      </p>
+
+      <div class="features">
+        <div class="feature-card">
+          <h3>Problem</h3>
+          <p>
+            Finding books manually in large libraries can be time-consuming
+            and frustrating, especially without clear shelf guidance.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Solution</h3>
+          <p>
+            Users can search for a book by name and instantly receive
+            its shelf and row location.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Technology</h3>
+          <p>
+            Built using HTML, CSS, and JavaScript as part of an academic
+            programming project.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <h3>Goal</h3>
+          <p>
+            To improve efficiency, reduce search time, and enhance the
+            overall library experience.
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-note">
+        Developed for academic purposes • Library Book Locator System
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

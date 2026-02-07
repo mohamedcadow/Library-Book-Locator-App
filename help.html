@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>How to Use • Library Book Locator</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #0f172a, #1e3a8a);
+      font-family: "Segoe UI", sans-serif;
+      color: white;
+    }
+    /* Header */
+header {
+  background-color: #1f2933;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+header p {
+  color: #cbd5e1;
+  margin-top: 5px;
+}
+
+    /* NAVBAR */
+    .navbar {
+      padding: 18px;
+      text-align: center;
+    }
+
+    .navbar a {
+      color: #c7d2fe;
+      margin: 0 14px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .navbar a:hover {
+      color: white;
+    }
+
+    /* HERO */
+    .help-hero {
+      min-height: calc(100vh - 70px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 30px;
+    }
+
+    .help-box {
+      max-width: 900px;
+      width: 100%;
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(16px);
+      border-radius: 26px;
+      padding: 55px;
+      box-shadow: 0 35px 90px rgba(0,0,0,0.55);
+    }
+
+    .help-box h1 {
+      font-size: 42px;
+      margin-bottom: 12px;
+    }
+
+    .help-box .subtitle {
+      font-size: 18px;
+      color: #cbd5f5;
+      margin-bottom: 45px;
+      line-height: 1.6;
+    }
+
+    /* STEPS */
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 25px;
+    }
+
+    .step-card {
+      background: rgba(255,255,255,0.12);
+      padding: 30px;
+      border-radius: 20px;
+    }
+
+    .step-card span {
+      font-size: 30px;
+      display: block;
+      margin-bottom: 12px;
+    }
+
+    .step-card h3 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      color: #93c5fd;
+    }
+
+    .step-card p {
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .footer-note {
+      margin-top: 45px;
+      text-align: center;
+      font-size: 14px;
+      color: #c7d2fe;
+    }
+  </style>
+</head>
+<body>
+     <header><h1>📚 Library Book Locator</h1>
+    <p>Find where any book is located inside the library</p>
+  </header>
+
+  <nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="sections.html">Library Sections</a>
+    <a href="help.html">How to Use</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <section class="help-hero">
+    <div class="help-box">
+      <h1>🛠 How to Use the System</h1>
+      <p class="subtitle">
+        Follow these simple steps to add books and quickly locate them
+        inside the library using the Book Locator system.
+      </p>
+
+      <div class="steps">
+        <div class="step-card">
+          <span>🏠</span>
+          <h3>Step 1: Open Home Page</h3>
+          <p>
+            Navigate to the Home page where the main book input and search
+            features are available.
+          </p>
+        </div>
+
+        <div class="step-card">
+          <span>✍️</span>
+          <h3>Step 2: Enter Book Details</h3>
+          <p>
+            Type the book title, category, shelf number, and row number
+            into the provided input fields.
+          </p>
+        </div>
+
+        <div class="step-card">
+          <span>💾</span>
+          <h3>Step 3: Add Book</h3>
+          <p>
+            Click the <strong>Add Book</strong> button to store the book’s
+            physical location in the system.
+          </p>
+        </div>
+
+        <div class="step-card">
+          <span>🔍</span>
+          <h3>Step 4: Search</h3>
+          <p>
+            Use the search box to find a book by typing part or all of
+            its title.
+          </p>
+        </div>
+
+        <div class="step-card">
+          <span>📍</span>
+          <h3>Step 5: View Location</h3>
+          <p>
+            The system will instantly display the shelf and row
+            where the book is located.
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-note">
+        Simple • Fast • Efficient — Library Book Locator
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
